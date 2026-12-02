@@ -457,13 +457,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 132167391}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8fbfa1c28ab302469f3b8142c31c966, type: 3}
+  m_Script: {fileID: 11500000, guid: 10a4efc17cc98f745b482c4e6f6e41fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerControl
   _tailTr: {fileID: 1774000699}
   _rb: {fileID: 132167393}
   _minRadius: 1
-  _pullStr: 10
+  _pullStr: 15
   _visual: {fileID: 1535602757}
   _shakeCurve:
     serializedVersion: 2
@@ -493,7 +493,7 @@ MonoBehaviour:
   _pullArrowObj: {fileID: 43239613}
   _pullArrowTr: {fileID: 43239614}
   _pullArrowSprRe: {fileID: 43239615}
-  _colMinPull: {r: 0, g: 1, b: 0.18169522, a: 1}
+  _colMinPull: {r: 0, g: 1, b: 0.14089525, a: 1}
   _colMaxPull: {r: 1, g: 0, b: 0, a: 1}
 --- !u!50 &132167393
 Rigidbody2D:
@@ -1887,7 +1887,7 @@ GameObject:
   m_Component:
   - component: {fileID: 358111637}
   - component: {fileID: 358111636}
-  - component: {fileID: 358111635}
+  - component: {fileID: 358111638}
   m_Layer: 0
   m_Name: BG2
   m_TagString: Untagged
@@ -1895,19 +1895,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &358111635
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 358111634}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 78602fa036142734aba15b1f3a1d2f83, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PanaramBG
-  _pan: 0.1
 --- !u!212 &358111636
 SpriteRenderer:
   serializedVersion: 3
@@ -1983,6 +1970,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &358111638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 358111634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92345e61a2d60524a8c8fd47ff258ad0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PanaramBG
+  _pan: 0.1
 --- !u!1 &389299854
 GameObject:
   m_ObjectHideFlags: 0
@@ -2406,7 +2406,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 519420028}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6bc229e0efb86674f913da5e8f0c43a7, type: 3}
+  m_Script: {fileID: 11500000, guid: c4beec92fb6eefe45a28245f947d340f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollower
   _zOffset: -5
@@ -3284,7 +3284,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 835639406}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 750b5524ed941ae4aa6144c0a30caf5a, type: 3}
+  m_Script: {fileID: 11500000, guid: f7ae25c125aec984492193be144d1a76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DieTrigger
 --- !u!61 &835639409
@@ -4179,7 +4179,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1162145662}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6dd32cb7b22e2064ba707d3951ee9e1e, type: 3}
+  m_Script: {fileID: 11500000, guid: 37381b59e51b2394aa02b19c13ae7e88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WinTrigger
   _pc: {fileID: 132167392}
@@ -4288,7 +4288,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1196443998}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 750b5524ed941ae4aa6144c0a30caf5a, type: 3}
+  m_Script: {fileID: 11500000, guid: f7ae25c125aec984492193be144d1a76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DieTrigger
 --- !u!58 &1196444000
@@ -6037,7 +6037,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1710325613}
   - component: {fileID: 1710325612}
-  - component: {fileID: 1710325614}
+  - component: {fileID: 1710325615}
   m_Layer: 0
   m_Name: BG
   m_TagString: Untagged
@@ -6120,7 +6120,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1710325614
+--- !u!114 &1710325615
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -6129,7 +6129,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1710325611}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 78602fa036142734aba15b1f3a1d2f83, type: 3}
+  m_Script: {fileID: 11500000, guid: 92345e61a2d60524a8c8fd47ff258ad0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PanaramBG
   _pan: 0.2
