@@ -345,7 +345,7 @@ TextureImporter:
         width: 166
         height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -354,6 +354,28 @@ TextureImporter:
       bones: []
       spriteID: 0da331a973000ca42bf3b2bf64988987
       internalID: 522534771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllAssets_10
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 150
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15a36ead1d23198428150d8064b06c28
+      internalID: 327880576
       vertices: []
       indices: 
       edges: []
@@ -378,6 +400,7 @@ TextureImporter:
     nameFileIdTable:
       AllAssets_0: 1091532484
       AllAssets_1: -962471659
+      AllAssets_10: 327880576
       AllAssets_2: 47743128
       AllAssets_3: 64297286
       AllAssets_4: -484855413
